@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">API_Practice2</string>
+
+    <string-array name="cities_array">
+        <item>Select City</item>
+        <item>Tangier</item>
+        <item>Tetouan</item>
+        <item>Casablanca</item>
+        <item>Rabat</item>
+        <item>Marrakech</item>
+        <item>Fes</item>
+        <item>Agadir</item>
+        <item>Meknes</item>
+        <item>Oujda</item>
+        <item>Kenitra</item>
+    </string-array>
+
+</resources>
